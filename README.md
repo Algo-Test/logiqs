@@ -1,0 +1,2 @@
+# logiqs
+AlgoTest Indicator SDK
